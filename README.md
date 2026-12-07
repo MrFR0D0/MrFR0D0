@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Dmitrii!
 
+🇬🇧 English · [🇷🇺 Русский](https://github.com/MrFR0D0/MrFR0D0/blob/master/README.ru.md)
+
 💻 I'm a Python backend developer and team lead. I build backend systems for manufacturing: I designed the backend of an MES for a metallurgical plant, built an internal FastAPI framework and, together with a self-hosted Gitea I introduced, consolidated the system from 50 containers into 10. Before software, I spent 8 years as a lead process engineer in aviation and energy machine-building, so I know shop-floor processes from the inside.
 
 📢 Open to opportunities: Middle / Middle+ · Remote
@@ -14,7 +16,7 @@ Backend of an **MES (Manufacturing Execution System) for a metallurgical plant**
 
 - Led a team of 5 (2 backend and 3 frontend developers)
 - Designed and developed the backend on FastAPI: API design and domain logic for the plant's business processes
-- Worked with plant sensor data — scale weights, temperature, electrical current, voltage and other: signals are stored on our side and served through our aggregation API; other data comes from the customer's systems via their API
+- Worked with plant sensor data — scale weights, temperature, electrical current, voltage and others: signals are stored on our side and served through our aggregation API; other data comes from the customer's systems via their API
 - Made weighing reliable: instead of showing the first raw reading while the scale is still settling, the service waits a couple of seconds for a stable signal and returns that weight — or a clear "weight is still changing, try again" error
 - Implemented point-in-time inventory and traceability on top of the graph layer: every quantity change creates a new product version linked to the previous one, and links carry validity periods — so the stock for any moment in the past is a query over the links valid at that time, and every batch can be traced back through its history
 - Proposed and set up a self-hosted Gitea on the customer's server, which changed how services were built: a single container could now hold a full multi-module service instead of many small single-purpose containers
