@@ -1,108 +1,121 @@
-# 👋 Hi, I'm Dmitrii!
+# 👋 Привет, я Дмитрий!
 
-🇬🇧 English · [🇷🇺 Русский](https://github.com/MrFR0D0/MrFR0D0/blob/master/README.ru.md)
+[🇬🇧 English](https://github.com/MrFR0D0/MrFR0D0/blob/master/README.en.md) · 🇷🇺 Русский
 
-💻 I'm a Python backend developer and team lead. I build backend systems for manufacturing: I designed the backend of an MES for a metallurgical plant, built an internal FastAPI framework and, together with a self-hosted Gitea I introduced, consolidated the system from 50 containers into 10. Before software, I spent 8 years as a lead process engineer in aviation and energy machine-building, so I know shop-floor processes from the inside.
+💻 Я Python backend-разработчик и тимлид. Создаю backend-системы для производства: проектировал backend MES для металлургического завода, разработал внутренний фреймворк на FastAPI и вместе с внедрённым мной self-hosted Gitea сократил систему с 50 контейнеров до 10. До разработки я 8 лет работал ведущим инженером-технологом в авиационном и энергетическом машиностроении, поэтому знаю производственные процессы изнутри.
 
-📢 Open to opportunities: Middle / Middle+ · Remote
+📢 Открыт к предложениям: Middle / Middle+ · Удалённо
 
-📬 Contact: d.nikolaev1994@gmail.com · Telegram: [@my_UUID](https://t.me/my_UUID)
+📬 Контакты: d.nikolaev1994@gmail.com · Telegram: [@my_UUID](https://t.me/my_UUID)
 
-## 💼 Experience
+## 💼 Опыт работы
 
-### Backend Developer & Team Lead — industrial automation company
+### Backend-разработчик и тимлид — компания в сфере промышленной автоматизации
 
-Backend of an **MES (Manufacturing Execution System) for a metallurgical plant**, covering the full production cycle — from raw material intake to finished goods.
+Backend **MES (системы управления производством) для металлургического завода**, охватывающей весь производственный цикл — от приёмки сырья до выпуска готовой продукции.
 
-- Led a team of 5 (2 backend and 3 frontend developers)
-- Designed and developed the backend on FastAPI: API design and domain logic for the plant's business processes
-- Worked with plant sensor data — scale weights, temperature, electrical current, voltage and others: signals are stored on our side and served through our aggregation API; other data comes from the customer's systems via their API
-- Made weighing reliable: instead of showing the first raw reading while the scale is still settling, the service waits a couple of seconds for a stable signal and returns that weight — or a clear "weight is still changing, try again" error
-- Implemented point-in-time inventory and traceability on top of the graph layer: every quantity change creates a new product version linked to the previous one, and links carry validity periods — so the stock for any moment in the past is a query over the links valid at that time, and every batch can be traced back through its history
-- Proposed and set up a self-hosted Gitea on the customer's server, which changed how services were built: a single container could now hold a full multi-module service instead of many small single-purpose containers
-- Consolidated the microservice system from 50 containers to 10 services: Gitea made larger services possible, and my framework corex (below) became the core of all 10
+- Руководил командой из 5 человек (2 backend- и 3 frontend-разработчика)
+- Проектировал и разрабатывал backend на FastAPI: проектирование API и доменной логики для бизнес-процессов завода
+- Работал с данными датчиков завода — масса с весов, температура, сила тока, напряжение и другие: сигналы хранятся на нашей стороне и отдаются через наш агрегирующий API; остальные данные приходят из систем заказчика через их API
+- Сделал взвешивание надёжным: вместо первого «сырого» показания, пока весы ещё колеблются, сервис пару секунд ждёт стабильный сигнал и возвращает эту массу — или понятную ошибку «масса на весах ещё меняется, попробуйте позже»
+- Разработал сервис-консьюмер на aiokafka и логику выявления тенденции износа фильер на волочильном стане: события станка и результаты лабораторных анализов читаются из Kafka, а при тенденции к выходу фильеры из строя мастер получает сигнал о проверке, а потенциально дефектная продукция блокируется к отгрузке (подробнее — в кейсе ниже)
+- Реализовал остатки на любой момент времени и прослеживаемость на графовом слое: каждое изменение количества создаёт новую версию продукции, связанную с предыдущей, а у связей есть периоды действия — поэтому остаток на любой момент в прошлом получается запросом по связям, действовавшим в этот момент, а любую партию можно проследить по её истории
+- Предложил и развернул self-hosted Gitea на сервере заказчика, что изменило подход к созданию сервисов: один контейнер теперь мог содержать полноценный многомодульный сервис вместо множества мелких узкоспециализированных контейнеров
+- Сократил микросервисную систему с 50 контейнеров до 10 сервисов: Gitea сделала возможными более крупные сервисы, а мой фреймворк corex (ниже) стал ядром всех 10
 
-### ⭐ Key achievement: corex — internal backend framework
+### ⭐ Ключевое достижение: corex — внутренний backend-фреймворк
 
-**Context:** The backend team kept rebuilding the same plumbing — routing, authentication, database access, response models, and shared utilities — for every new service. This slowed delivery and introduced inconsistent, hard-to-track bugs.
+**Контекст:** Backend-команда раз за разом заново писала одну и ту же инфраструктуру — роутинг, аутентификацию, доступ к БД, модели ответов и общие утилиты — для каждого нового сервиса. Это замедляло разработку и порождало несогласованные, трудно отслеживаемые ошибки.
 
-**What I built:** On my own initiative, alongside my main responsibilities, I designed and developed an internal framework on top of FastAPI, which the company came to call corex. It standardizes these cross-cutting concerns into reusable layers, so new services and endpoints follow a consistent pattern instead of being rebuilt from scratch each time.
+**Что я сделал:** По собственной инициативе, параллельно с основными задачами, я спроектировал и разработал внутренний фреймворк поверх FastAPI, который в компании стали называть corex. Он выносит эти сквозные задачи в переиспользуемые слои, поэтому новые сервисы и эндпоинты строятся по единому шаблону, а не пишутся каждый раз с нуля.
 
-**Impact:** Together with the move to a self-hosted Gitea, the system was consolidated from 50 containers down to 10, and corex became the core of every one of them. Less duplicated code, fewer bugs caused by ad-hoc auth/routing implementations, and the team could focus on business logic instead of infrastructure boilerplate. It became the team's standard for every service.
+**Результат:** Вместе с переходом на self-hosted Gitea система сократилась с 50 контейнеров до 10, и corex стал ядром каждого из них. Меньше дублирующегося кода, меньше ошибок из-за разрозненных реализаций авторизации и роутинга, и команда смогла сосредоточиться на бизнес-логике, а не на инфраструктурном шаблонном коде. Фреймворк стал стандартом команды для всех сервисов.
 
-*Implementation details and source code are proprietary to my employer and aren't shared publicly — happy to walk through the design decisions in an interview.*
+*Детали реализации и исходный код являются собственностью работодателя и не публикуются — готов подробно рассказать о проектных решениях на собеседовании.*
 
-## 🧰 Skills & Tech
+### ⭐ Кейс: выявление износа фильер на волочильном стане (Kafka)
 
-| Category | Stack |
+**Контекст:** На волочильном стане проволока протягивается через фильеры. Износ фильеры сказывается на качестве проволоки, поэтому важно заметить тенденцию к выходу фильеры из строя заранее, а не после того, как выпущена потенциально дефектная продукция.
+
+**Что я сделал:** Разработал сервис-консьюмер на aiokafka и логику выявления тенденции износа. События станка и результаты лабораторных анализов читаются из Kafka, сервис анализирует их и определяет, что фильера движется к выходу из строя.
+
+**Результат:** При такой тенденции мастер получает сигнал о проверке фильеры, а потенциально дефектная продукция блокируется к отгрузке.
+
+*Код принадлежит работодателю и не публикуется — готов рассказать о решении на собеседовании.*
+
+## 🧰 Навыки и технологии
+
+| Категория | Стек |
 |---|---|
-| **Languages & Frameworks** | <img height="28" src="https://skillicons.dev/icons?i=python,fastapi,django,flask" /> <img height="28" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /><br/>Python, FastAPI, Django, Django REST Framework, Flask, Pydantic, pydantic-settings |
-| **Async & Concurrency** | <img height="28" src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" /><br/>asyncio, async FastAPI, async SQLAlchemy, httpx (async), aiogram, Telethon, Celery, threading, multiprocessing, concurrent.futures (ThreadPool / ProcessPool) |
-| **Databases & ORM** | <img height="28" src="https://skillicons.dev/icons?i=postgres,sqlite,redis" /> <img height="28" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Alembic-6BA81E?style=flat-square&logoColor=white" /><br/>PostgreSQL, SQLite, Redis, SQLAlchemy, Alembic |
-| **Bots & Integrations** | <img height="28" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /><br/>Telegram Bot API (aiogram), Telegram MTProto client (Telethon), Webhooks, REST API integrations |
-| **Tools & Libraries** | <img height="28" src="https://skillicons.dev/icons?i=docker,git" /> <img height="28" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" /> <img height="28" src="https://img.shields.io/badge/pre--commit-FAB040?style=flat-square&logo=precommit&logoColor=black" /> <img height="28" src="https://img.shields.io/badge/mypy-2A6DB2?style=flat-square&logoColor=white" /><br/>Docker, Docker Compose, Git, Jupyter Notebook, uv, Ruff, mypy, pre-commit |
-| **Testing** | <img height="28" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" /><br/>pytest (fixtures, parametrize, monkeypatch), unittest.mock, FastAPI TestClient (httpx), unit & integration tests with a test database, pytest-cov (branch coverage) |
-| **DevOps** | <img height="28" src="https://skillicons.dev/icons?i=githubactions,nginx" /> <img height="28" src="https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logoColor=white" /><br/>GitHub Actions (CI/CD, matrix builds), Dependabot, Nginx, Gunicorn |
+| **Языки и фреймворки** | <img height="28" src="https://skillicons.dev/icons?i=python,fastapi,django,flask" /> <img height="28" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /><br/>Python, FastAPI, Django, Django REST Framework, Flask, Pydantic, pydantic-settings |
+| **Асинхронность и конкурентность** | <img height="28" src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" /><br/>asyncio, async FastAPI, async SQLAlchemy, httpx (async), aiogram, Telethon, Celery, threading, multiprocessing, concurrent.futures (ThreadPool / ProcessPool) |
+| **Брокеры сообщений и оркестрация** | <img height="28" src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" /><br/>Apache Kafka (aiokafka), Apache Airflow |
+| **Базы данных и ORM** | <img height="28" src="https://skillicons.dev/icons?i=postgres,sqlite,redis" /> <img height="28" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Alembic-6BA81E?style=flat-square&logoColor=white" /><br/>PostgreSQL, SQLite, Redis, SQLAlchemy, Alembic |
+| **Боты и интеграции** | <img height="28" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /><br/>Telegram Bot API (aiogram), MTProto-клиент Telegram (Telethon), вебхуки, интеграции с REST API |
+| **Инструменты и библиотеки** | <img height="28" src="https://skillicons.dev/icons?i=docker,git" /> <img height="28" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" /> <img height="28" src="https://img.shields.io/badge/pre--commit-FAB040?style=flat-square&logo=precommit&logoColor=black" /> <img height="28" src="https://img.shields.io/badge/mypy-2A6DB2?style=flat-square&logoColor=white" /><br/>Docker, Docker Compose, Git, Jupyter Notebook, uv, Ruff, mypy, pre-commit |
+| **Тестирование** | <img height="28" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" /><br/>pytest (fixtures, parametrize, monkeypatch), unittest.mock, FastAPI TestClient (httpx), unit- и интеграционные тесты с тестовой БД, pytest-cov (покрытие ветвей) |
+| **DevOps** | <img height="28" src="https://skillicons.dev/icons?i=githubactions,nginx" /> <img height="28" src="https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logoColor=white" /><br/>GitHub Actions (CI/CD, матричные сборки), Dependabot, Nginx, Gunicorn |
 
-*Also worked with: JWT (PyJWT / python-jose), Loguru*
+*Также работал с: JWT (PyJWT / python-jose), Loguru*
 
-**What I can do:**
-- Design REST APIs and relational schemas, from data model to migrations (FastAPI, DRF, PostgreSQL, SQLAlchemy, Alembic)
-- Optimize SQL queries: indexes, `EXPLAIN ANALYZE`, eliminating N+1 queries
-- Choose the right concurrency model: asyncio and threads for I/O-bound work, processes for CPU-bound work
-- Build observable, well-tested services: structured logging with request IDs, unit and integration tests, strict linting and typing in CI
-- Ship to production: Docker, Nginx/Gunicorn, CI/CD pipelines in GitHub Actions
-- Lead a small development team: task breakdown, coordination, technical decisions
+**Что я умею:**
+- Проектировать REST API и реляционные схемы — от модели данных до миграций (FastAPI, DRF, PostgreSQL, SQLAlchemy, Alembic)
+- Работать с потоками событий: консьюмеры Kafka на aiokafka, обработка данных оборудования в реальном времени
+- Оптимизировать SQL-запросы: индексы, `EXPLAIN ANALYZE`, устранение N+1 запросов
+- Выбирать подходящую модель конкурентности: asyncio и потоки для I/O-bound задач, процессы для CPU-bound задач
+- Создавать наблюдаемые и хорошо протестированные сервисы: структурированное логирование с request ID, unit- и интеграционные тесты, строгий линтинг и проверка типов в CI
+- Выводить в продакшен: Docker, Nginx/Gunicorn, CI/CD-пайплайны в GitHub Actions
+- Руководить небольшой командой разработки: декомпозиция задач, координация, технические решения
 
-## 🚀 Projects
+## 🚀 Проекты
 
 ### 🏭 [onsite-floor](https://github.com/MrFR0D0/onsite-floor)
 
-Self-hosted OEE and shop-floor traceability for small manufacturers — a source-available project that grows out of my MES and manufacturing background. *Early development: the foundation is in place, domain features are being built step by step.*
+Self-hosted система учёта OEE и прослеживаемости на производстве для небольших предприятий — source-available проект, выросший из моего опыта в MES и производстве. *Ранняя стадия разработки: фундамент готов, доменные функции добавляются постепенно.*
 
-**Built so far:**
-- FastAPI service foundation with a uniform response envelope (`data` + `meta`), limit/offset pagination and a single error format with stable error codes
-- Request tracing: an `X-Request-ID` middleware that propagates the id through the request context into every log line; access log and optional JSON logging
-- Configuration via pydantic-settings (environment variables and `.env`)
-- Unit and API tests (pytest, FastAPI TestClient), branch coverage
-- Strict quality gates: mypy, ruff with an extended rule set, pre-commit hooks mirrored in CI
-- GitHub Actions CI on Python 3.12 and 3.13, Dependabot for dependencies and actions
+**Что уже сделано:**
+- Фундамент сервиса на FastAPI с единым форматом ответа (`data` + `meta`), пагинацией limit/offset и единым форматом ошибок со стабильными кодами
+- Трассировка запросов: middleware `X-Request-ID`, который передаёт идентификатор через контекст запроса в каждую строку лога; access-лог и опциональное логирование в JSON
+- Конфигурация через pydantic-settings (переменные окружения и `.env`)
+- Unit- и API-тесты (pytest, FastAPI TestClient), покрытие ветвей
+- Строгие проверки качества: mypy, ruff с расширенным набором правил, pre-commit хуки, повторяющие проверки CI
+- CI в GitHub Actions на Python 3.12 и 3.13, Dependabot для зависимостей и actions
 
-Stack: Python 3.12+, FastAPI, Pydantic, pydantic-settings, pytest, mypy, Ruff, GitHub Actions, uv
+Стек: Python 3.12+, FastAPI, Pydantic, pydantic-settings, pytest, mypy, Ruff, GitHub Actions, uv
 
-### 🔒 Content Automation Platform *(private)*
+### 🔒 Платформа автоматизации контента *(приватный)*
 
-A joint side project: automated publishing of content from an Obsidian vault to messaging channels.
+Совместный pet-проект: автоматическая публикация контента из хранилища Obsidian в каналы мессенджеров.
 
-**What's built so far:**
-- Idempotent publishing: a publish journal with atomic writes prevents duplicate posts on re-runs, and it is saved even after a partial failure
-- Pluggable channels: a common `Sender` protocol and a channel registry, so new channels are added without touching the core
-- Obsidian Markdown → Telegram HTML conversion, per-channel versions of a post, scheduled `publish_at`
-- Runs in GitHub Actions: the private content repo is checked out via a deploy key, secrets are kept in GitHub Secrets, and only one run at a time is allowed to rule out duplicate posts
-- Tests with fake clients, mypy, ruff, pre-commit, CI, Dependabot
+**Что уже сделано:**
+- Идемпотентная публикация: журнал публикаций с атомарной записью исключает дубли постов при повторных запусках и сохраняется даже после частичного сбоя
+- Подключаемые каналы: общий протокол `Sender` и реестр каналов, поэтому новые каналы добавляются без изменения ядра
+- Конвертация Markdown Obsidian → HTML Telegram, отдельные версии поста для каждого канала, отложенная публикация по `publish_at`
+- Запуск в GitHub Actions: приватный репозиторий с контентом подключается по deploy key, секреты хранятся в GitHub Secrets, одновременно разрешён только один запуск, чтобы исключить дубли постов
+- Тесты с фейковыми клиентами, mypy, ruff, pre-commit, CI, Dependabot
 
-Stack: Python 3.14, httpx, pydantic-settings, PyYAML, pytest, GitHub Actions, uv
+Стек: Python 3.14, httpx, pydantic-settings, PyYAML, pytest, GitHub Actions, uv
 
-*Private repository — happy to walk through the code and design decisions during an interview.*
+*Приватный репозиторий — готов показать код и рассказать о проектных решениях на собеседовании.*
 
 ### ⚔️ [Legends of Wuno](https://github.com/Kesh113/Legends-of-Wuno)
 
-A commercial RPG game — volunteer (pro bono) backend contribution, working within a development team.
+Коммерческая RPG-игра — безвозмездное (pro bono) участие в backend-разработке в составе команды.
 
-**My contribution:**
-- Built the in-game shop module: product catalog, checkout endpoint, order-confirmation emails, inventory deduction on purchase
-- Built character-creation endpoints: location, character, and nickname selection
-- Configured Django/Celery entrypoints in Docker
+**Мой вклад:**
+- Разработал модуль внутриигрового магазина: каталог товаров, эндпоинт оформления заказа, письма с подтверждением заказа, списание товаров со склада при покупке
+- Разработал эндпоинты создания персонажа: выбор локации, персонажа и никнейма
+- Настроил entrypoint-скрипты Django/Celery в Docker
 
-Stack: Python 3.12, Django, DRF, PostgreSQL, Docker, Celery, Ruff, pre-commit
+Стек: Python 3.12, Django, DRF, PostgreSQL, Docker, Celery, Ruff, pre-commit
 
 ### 🥗 [Foodgram](https://github.com/MrFR0D0/foodgram)
 
-A recipe publishing and management service · [Live demo (only static)](https://mrfr0d0.github.io/foodgram/)
+Сервис для публикации рецептов и управления ими · [Живое демо (только статическая версия)](https://mrfr0d0.github.io/foodgram/)
 
-**My contribution:**
-- Full backend: authentication, subscriptions, shopping lists, favorites
-- Docker build, deployment with Gunicorn and Nginx
-- CI/CD with GitHub Actions: Docker image builds and deployment to a server with PostgreSQL
+**Мой вклад:**
+- Весь backend: аутентификация, подписки, списки покупок, избранное
+- Сборка Docker, деплой с Gunicorn и Nginx
+- CI/CD в GitHub Actions: сборка Docker-образов и деплой на сервер с PostgreSQL
 
-Stack: Python, Django, DRF, Docker, PostgreSQL, Nginx, Gunicorn, GitHub Actions
+Стек: Python, Django, DRF, Docker, PostgreSQL, Nginx, Gunicorn, GitHub Actions
