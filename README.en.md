@@ -71,17 +71,19 @@ Backend of an **MES (Manufacturing Execution System) for a metallurgical plant**
 
 ### 🏭 [onsite-floor](https://github.com/MrFR0D0/onsite-floor)
 
-Self-hosted OEE and shop-floor traceability for small manufacturers — a source-available project that grows out of my MES and manufacturing background. *Early development: the foundation is in place, domain features are being built step by step.*
+Self-hosted OEE and shop-floor traceability for small manufacturers — a source-available project that grows out of my MES and manufacturing background. *Early development: the technical foundation and authentication are in place; OEE and traceability features are still to come.*
 
 **Built so far:**
-- FastAPI service foundation with a uniform response envelope (`data` + `meta`), limit/offset pagination and a single error format with stable error codes
-- Request tracing: an `X-Request-ID` middleware that propagates the id through the request context into every log line; access log and optional JSON logging
-- Configuration via pydantic-settings (environment variables and `.env`)
-- Unit and API tests (pytest, FastAPI TestClient), branch coverage
-- Strict quality gates: mypy, ruff with an extended rule set, pre-commit hooks mirrored in CI
-- GitHub Actions CI on Python 3.12 and 3.13, Dependabot for dependencies and actions
+- FastAPI service foundation: uniform response (`data` + `meta`) and error formats with stable error codes, limit/offset pagination, `X-Request-ID` in request logs, optional JSON logging, configuration via pydantic-settings
+- Server-side session authentication: CSRF token, idle and maximum session lifetime, growing pauses after wrong passwords, Argon2 password hashing
+- Roles and permissions, an audit log of sign-ins, sign-outs and password operations
+- Access management without e-mail, suitable for an offline network: CLI commands to create the administrator and reset passwords
+- `domain` / `data` / `presentation` layers, data changes go through a Unit of Work
+- PostgreSQL with TimescaleDB, async SQLAlchemy, Alembic migrations, a Docker Compose database for development
+- Unit, API, contract and integration tests: contract tests run one suite against the in-memory and PostgreSQL implementations, integration tests use a real database; branch coverage
+- GitHub Actions CI on Python 3.14: ruff, strict mypy, applying migrations and checking them against the models, tests; pre-commit hooks for code checks, Dependabot
 
-Stack: Python 3.12+, FastAPI, Pydantic, pydantic-settings, pytest, mypy, Ruff, GitHub Actions, uv
+Stack: Python 3.14+, FastAPI, Pydantic, pydantic-settings, SQLAlchemy, asyncpg, Alembic, PostgreSQL, TimescaleDB, Argon2, Docker Compose, pytest, mypy, Ruff, GitHub Actions, uv
 
 ### 🔒 Content Automation Platform *(private)*
 
