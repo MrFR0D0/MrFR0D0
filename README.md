@@ -48,7 +48,7 @@ Backend **MES (системы управления производством) �
 <!-- stack:start -->
 | Категория | Стек |
 |---|---|
-| **Языки** | <img height="28" src="https://skillicons.dev/icons?i=python,bash,html,css,sass" /><br/>Python, SQL, Shell (sh / bash), HTML / CSS, SCSS, CSS Modules |
+| **Языки** | <img height="28" src="https://skillicons.dev/icons?i=python,bash,html,css" /><br/>Python, SQL, Shell (sh / bash), HTML / CSS |
 | **Фреймворки и библиотеки** | <img height="28" src="https://skillicons.dev/icons?i=fastapi,django,flask,htmx,bootstrap" /> <img height="28" src="https://img.shields.io/badge/Jinja2-7E0C1B?style=flat-square&logo=jinja&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /><br/>FastAPI, Django, Flask, Jinja2, Pydantic, HTMX, Bootstrap |
 | **Расширения фреймворков** | <img height="28" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /><br/>Django REST Framework, pydantic-settings |
 | **Асинхронность и конкурентность** | asyncio, threading, concurrent.futures, multiprocessing |
