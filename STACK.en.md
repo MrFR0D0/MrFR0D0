@@ -18,4 +18,4 @@
 | Development Tools | Ruff, mypy, pre-commit, uv, Git, GitHub, Obsidian, Jupyter Notebook, Flake8 & plugins, isort, Hatchling, setuptools, Templater (Obsidian plugin), Meta Bind (Obsidian plugin), Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs, Mermaid |
 | Security & Authentication | argon2-cffi, PyJWT, Keycloak, cryptography |
 | Data Analysis | pandas, NumPy, Matplotlib, openpyxl |
-| Utility Libraries | Loguru, logging, python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-dateutil, typing_extensions, Pygame, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif |
+| Utility Libraries | Loguru, logging, python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-dateutil, typing_extensions, Pygame, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif, tzdata |
