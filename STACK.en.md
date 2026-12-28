@@ -6,8 +6,8 @@
 
 | Category | Technologies |
 |---|---|
-| Languages | Python, SQL, Shell (sh / bash) |
-| Frameworks & Libraries | FastAPI, Django, Flask, Jinja2, Pydantic, Starlette, Nuclio |
+| Languages | Python, SQL, Shell (sh / bash), HTML / CSS, SCSS, CSS Modules |
+| Frameworks & Libraries | FastAPI, Django, Flask, Jinja2, Pydantic, HTMX, Bootstrap, Starlette, Nuclio |
 | Framework Extensions | Django REST Framework, pydantic-settings, Flask-Login, Flask-WTF, WTForms, Flask-SQLAlchemy, Werkzeug, Djoser, Simple JWT, django-filter, django-cors-headers, fastapi-problem-details, python-multipart, ReDoc / OpenAPI, drf-spectacular |
 | Async & Concurrency | asyncio, threading, concurrent.futures, multiprocessing, contextvars |
 | Message Brokers & Background Jobs | Celery, Apache Kafka (aiokafka), Apache Airflow |
