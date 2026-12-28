@@ -48,7 +48,7 @@ Backend of an **MES (Manufacturing Execution System) for a metallurgical plant**
 <!-- stack:start -->
 | Category | Stack |
 |---|---|
-| **Languages** | <img height="28" src="https://skillicons.dev/icons?i=python,bash" /><br/>Python, SQL, Shell (sh / bash) |
+| **Languages** | <img height="28" src="https://skillicons.dev/icons?i=bash" /><br/>SQL, Shell (sh / bash) |
 | **Frameworks & Libraries** | <img height="28" src="https://skillicons.dev/icons?i=fastapi,django,flask" /> <img height="28" src="https://img.shields.io/badge/Jinja2-7E0C1B?style=flat-square&logo=jinja&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /><br/>FastAPI, Django, Flask, Jinja2, Pydantic |
 | **Framework Extensions** | <img height="28" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /><br/>Django REST Framework, pydantic-settings |
 | **Async & Concurrency** | asyncio, threading, concurrent.futures, multiprocessing |
