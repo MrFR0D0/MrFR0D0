@@ -61,6 +61,8 @@ Backend of an **MES (Manufacturing Execution System) for a metallurgical plant**
 | **Security & Authentication** | <img height="28" src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" /><br/>argon2-cffi, PyJWT, Keycloak, cryptography |
 | **Data Analysis** | <img height="28" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /><br/>pandas, NumPy, Matplotlib |
 | **Utility Libraries** | Loguru, logging |
+
+📋 [Full list of technologies](https://github.com/MrFR0D0/MrFR0D0/blob/master/STACK.en.md)
 <!-- stack:end -->
 
 **What I can do:**

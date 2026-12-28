@@ -61,6 +61,8 @@ Backend **MES (системы управления производством) �
 | **Безопасность и авторизация** | <img height="28" src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" /><br/>argon2-cffi, PyJWT, Keycloak, cryptography |
 | **Анализ данных** | <img height="28" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /><br/>pandas, NumPy, Matplotlib |
 | **Вспомогательные библиотеки** | Loguru, logging |
+
+📋 [Полный перечень технологий](https://github.com/MrFR0D0/MrFR0D0/blob/master/STACK.md)
 <!-- stack:end -->
 
 **Что я умею:**

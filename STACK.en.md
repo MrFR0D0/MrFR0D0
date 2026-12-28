@@ -1,0 +1,21 @@
+<!-- Файл собирается автоматически, ручные правки не сохранятся. -->
+
+# 📋 Full list of technologies
+
+🇬🇧 English · [🇷🇺 Русский](https://github.com/MrFR0D0/MrFR0D0/blob/master/STACK.md) · [← Profile](https://github.com/MrFR0D0/MrFR0D0/blob/master/README.en.md)
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, SQL, Shell (sh / bash) |
+| Frameworks & Libraries | FastAPI, Django, Flask, Jinja2, Pydantic, Starlette, Nuclio |
+| Framework Extensions | Django REST Framework, pydantic-settings, Flask-Login, Flask-WTF, WTForms, Flask-SQLAlchemy, Werkzeug, Djoser, Simple JWT, django-filter, django-cors-headers, fastapi-problem-details, python-multipart, ReDoc / OpenAPI, drf-spectacular |
+| Async & Concurrency | asyncio, threading, concurrent.futures, multiprocessing, contextvars |
+| Message Brokers & Background Jobs | Celery, Apache Kafka (aiokafka), Apache Airflow |
+| Databases & ORM | PostgreSQL, TimescaleDB, SQLite, Redis, SQLAlchemy, Alembic, asyncpg, psycopg2, aiocache |
+| Bots & Integrations | HTTPX, pyTelegramBotAPI (telebot), VK API, MAX Bot API, Google Drive API, aiogram, Telethon, httpx2, Requests, Telegram Bot API, Totum, smtplib |
+| Testing | pytest, unittest, pytest-cov, pytest-django, pytest-timeout |
+| DevOps | Uvicorn, Gunicorn, Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI, GitHub Pages, Docker Hub, Dependabot, launchd (macOS) |
+| Development Tools | Ruff, mypy, pre-commit, uv, Git, GitHub, Obsidian, Jupyter Notebook, Flake8 & plugins, isort, Black, Hatchling, setuptools, Templater (Obsidian plugin), Meta Bind (Obsidian plugin), Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs, Mermaid |
+| Security & Authentication | argon2-cffi, PyJWT, Keycloak, cryptography |
+| Data Analysis | pandas, NumPy, Matplotlib, openpyxl |
+| Utility Libraries | Loguru, logging, python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-json-logger, python-dateutil, typing_extensions, Pygame, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif |
