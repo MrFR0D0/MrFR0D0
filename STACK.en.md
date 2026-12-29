@@ -8,7 +8,7 @@
 |---|---|
 | Languages | Python, SQL, Shell (sh / bash), JavaScript, TypeScript, HTML / CSS |
 | Frameworks & Libraries | FastAPI, Django, Flask, Jinja2, Pydantic, React, HTMX, Bootstrap, Starlette, Nuclio |
-| Framework Extensions | Django REST Framework, pydantic-settings, Flask-Login, Flask-WTF, WTForms, Flask-SQLAlchemy, Werkzeug, Djoser, Simple JWT, django-filter, django-cors-headers, fastapi-problem-details, python-multipart, ReDoc / OpenAPI, drf-spectacular |
+| Framework Extensions | Django REST Framework, pydantic-settings, ReDoc / OpenAPI, Flask-Login, Flask-WTF, WTForms, Flask-SQLAlchemy, Werkzeug, Djoser, Simple JWT, django-filter, django-cors-headers, fastapi-problem-details, python-multipart, drf-spectacular |
 | Async & Concurrency | asyncio, threading, concurrent.futures, multiprocessing, contextvars |
 | Message Brokers & Background Jobs | Celery, Apache Kafka (aiokafka), Apache Airflow |
 | Databases & ORM | PostgreSQL, TimescaleDB, SQLite, Redis, SQLAlchemy, Alembic, asyncpg, psycopg2, aiocache |
@@ -18,4 +18,4 @@
 | Development Tools | Ruff, mypy, pre-commit, uv, Git, GitHub, Obsidian, Jupyter Notebook, Vite, Node.js, npm, Flake8 & plugins, isort, Hatchling, setuptools, Templater (Obsidian plugin), Meta Bind (Obsidian plugin), Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs, Mermaid |
 | Security & Authentication | argon2-cffi, PyJWT, Keycloak, cryptography |
 | Data Analysis | pandas, NumPy, Matplotlib, openpyxl |
-| Utility Libraries | Loguru, logging, python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-dateutil, typing_extensions, Pygame, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif, tzdata |
+| Utility Libraries | Loguru, python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-dateutil, typing_extensions, Pygame, logging, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif, tzdata |
