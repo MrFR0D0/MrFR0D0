@@ -15,7 +15,7 @@
 | Bots & Integrations | HTTPX, pyTelegramBotAPI (telebot), VK API, MAX Bot API, Google Drive API, aiogram, Telethon, Axios, httpx2, Requests, Telegram Bot API, Totum, smtplib |
 | Testing | pytest, unittest, coverage, pytest-cov, pytest-django, pytest-timeout |
 | DevOps | Uvicorn, Gunicorn, Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI, GitHub Pages, Dependabot, Docker Hub, launchd (macOS) |
-| Development Tools | Ruff, mypy, pre-commit, uv, Git, GitHub, Obsidian, Jupyter Notebook, Vite, Node.js, npm, Flake8 & plugins, isort, Hatchling, setuptools, Templater (Obsidian plugin), Meta Bind (Obsidian plugin), Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs, Mermaid |
+| Development Tools | Ruff, mypy, pre-commit, uv, Git, GitHub, Obsidian, Jupyter Notebook, Vite, Node.js, npm, Loguru, Flake8 & plugins, isort, Hatchling, setuptools, Templater (Obsidian plugin), Meta Bind (Obsidian plugin), Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs, Mermaid, logging |
 | Security & Authentication | argon2-cffi, PyJWT, Keycloak, cryptography |
 | Data Analysis | pandas, NumPy, Matplotlib, openpyxl |
-| Utility Libraries | Loguru, python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-dateutil, typing_extensions, Pygame, logging, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif, tzdata |
+| Utility Libraries | python-dotenv, PyYAML, pybase62, Click, argparse, tabulate, python-dateutil, typing_extensions, Pygame, subprocess, python-docx, WeasyPrint, ReportLab, XlsxWriter, pypdf, Pillow, pillow-heif, tzdata |
