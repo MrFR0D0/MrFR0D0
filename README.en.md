@@ -48,8 +48,8 @@ Backend of an **MES (Manufacturing Execution System) for a metallurgical plant**
 <!-- stack:start -->
 | Category | Stack |
 |---|---|
-| **Languages** | <img height="28" src="https://skillicons.dev/icons?i=python,bash,html,css" /><br/>Python, SQL, Shell (sh / bash), HTML / CSS |
-| **Frameworks & Libraries** | <img height="28" src="https://skillicons.dev/icons?i=fastapi,django,flask,htmx,bootstrap" /> <img height="28" src="https://img.shields.io/badge/Jinja2-7E0C1B?style=flat-square&logo=jinja&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /><br/>FastAPI, Django, Flask, Jinja2, Pydantic, HTMX, Bootstrap |
+| **Languages** | <img height="28" src="https://skillicons.dev/icons?i=python,bash,ts,html,css" /><br/>Python, SQL, Shell (sh / bash), TypeScript, HTML / CSS |
+| **Frameworks & Libraries** | <img height="28" src="https://skillicons.dev/icons?i=fastapi,django,flask,react,htmx,bootstrap" /> <img height="28" src="https://img.shields.io/badge/Jinja2-7E0C1B?style=flat-square&logo=jinja&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /><br/>FastAPI, Django, Flask, Jinja2, Pydantic, React, HTMX, Bootstrap |
 | **Framework Extensions** | <img height="28" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /><br/>Django REST Framework, pydantic-settings |
 | **Async & Concurrency** | asyncio, threading, concurrent.futures, multiprocessing |
 | **Message Brokers & Background Jobs** | <img height="28" src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" /><br/>Celery, Apache Kafka (aiokafka), Apache Airflow |
