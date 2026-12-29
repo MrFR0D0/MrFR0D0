@@ -14,7 +14,7 @@
 | Databases & ORM | PostgreSQL, TimescaleDB, SQLite, Redis, SQLAlchemy, Alembic, asyncpg, psycopg2, aiocache |
 | Bots & Integrations | HTTPX, pyTelegramBotAPI (telebot), VK API, MAX Bot API, Google Drive API, aiogram, Telethon, httpx2, Requests, Telegram Bot API, Totum, smtplib |
 | Testing | pytest, unittest, coverage, pytest-cov, pytest-django, pytest-timeout |
-| DevOps | Uvicorn, Gunicorn, Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI, GitHub Pages, Docker Hub, Dependabot, launchd (macOS) |
+| DevOps | Uvicorn, Gunicorn, Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI, GitHub Pages, Dependabot, Docker Hub, launchd (macOS) |
 | Development Tools | Ruff, mypy, pre-commit, uv, Git, GitHub, Obsidian, Jupyter Notebook, Flake8 & plugins, isort, Hatchling, setuptools, Templater (Obsidian plugin), Meta Bind (Obsidian plugin), Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs, Mermaid |
 | Security & Authentication | argon2-cffi, PyJWT, Keycloak, cryptography |
 | Data Analysis | pandas, NumPy, Matplotlib, openpyxl |
