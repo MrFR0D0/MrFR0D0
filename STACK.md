@@ -8,6 +8,7 @@
 
 | Technology | What it is |
 |---|---|
+| Python | General-purpose programming language. Good for backends, scripts, data analysis and automation. |
 | JavaScript | Programming language of the browser. Makes pages interactive and also runs on the server with Node.js. |
 | TypeScript | JavaScript with type checking. Finds errors before the code runs and helps in large projects. |
 | HTML / CSS | Markup and styling of web pages: HTML sets the structure, CSS the look. |
