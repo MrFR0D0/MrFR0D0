@@ -13,7 +13,7 @@
 <!-- stack:start -->
 | Category | Stack |
 |---|---|
-| **Languages** | <img height="28" src="https://skillicons.dev/icons?i=python,js,ts,html,css,bash" /><br/>Python, JavaScript, TypeScript, HTML / CSS, SQL, Shell (sh / bash) |
+| **Languages** | <img height="28" src="https://skillicons.dev/icons?i=js,ts,html,css,bash" /><br/>JavaScript, TypeScript, HTML / CSS, SQL, Shell (sh / bash) |
 | **Frameworks & Libraries** | <img height="28" src="https://skillicons.dev/icons?i=fastapi,django,flask,react,htmx" /> <img height="28" src="https://img.shields.io/badge/Jinja2-7E0C1B?style=flat-square&logo=jinja&logoColor=white" /> <img height="28" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" /> <img height="28" src="https://skillicons.dev/icons?i=bootstrap" /><br/>FastAPI, Django, Flask, React, HTMX, Jinja2, Pydantic, Bootstrap |
 | **Framework Extensions** | <img height="28" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /><br/>Django REST Framework, pydantic-settings, ReDoc / OpenAPI |
 | **Async & Concurrency** | asyncio, threading, multiprocessing, concurrent.futures |
