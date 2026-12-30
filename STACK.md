@@ -1,191 +1,191 @@
 <!-- Файл собирается автоматически, ручные правки не сохранятся. -->
 
-# 📋 Полный перечень технологий
+# 📋 Full list of technologies
 
-[🇬🇧 English](https://github.com/MrFR0D0/MrFR0D0/blob/master/STACK.en.md) · 🇷🇺 Русский · [← Профиль](https://github.com/MrFR0D0)
+🇬🇧 English · [🇷🇺 Русский](https://github.com/MrFR0D0/MrFR0D0/blob/master/STACK.ru.md) · [← Profile](https://github.com/MrFR0D0)
 
-## Языки
+## Languages
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Python | Язык программирования общего назначения. Подходит для backend, скриптов, анализа данных и автоматизации. |
-| JavaScript | Язык программирования для браузера. Делает страницы интерактивными, работает и на сервере через Node.js. |
-| TypeScript | JavaScript с проверкой типов. Находит ошибки до запуска и помогает в больших проектах. |
-| HTML / CSS | Разметка и оформление веб-страниц: HTML задаёт структуру, CSS внешний вид. |
-| SQL | Язык запросов к реляционным базам: выборка, изменение данных, создание таблиц. |
-| Shell (sh / bash) | Язык командной строки. Нужен для запуска программ и автоматизации шагов на сервере и в контейнерах. |
+| Python | General-purpose programming language. Good for backends, scripts, data analysis and automation. |
+| JavaScript | Programming language of the browser. Makes pages interactive and also runs on the server with Node.js. |
+| TypeScript | JavaScript with type checking. Finds errors before the code runs and helps in large projects. |
+| HTML / CSS | Markup and styling of web pages: HTML sets the structure, CSS the look. |
+| SQL | Query language for relational databases: reading and changing data, creating tables. |
+| Shell (sh / bash) | Command-line language. Used to start programs and automate steps on servers and in containers. |
 
-## Фреймворки и библиотеки
+## Frameworks & Libraries
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| FastAPI | Асинхронный фреймворк для API. Проверяет данные по типам Python и сам строит документацию. |
-| Django | Полный веб-фреймворк: ORM, админка, формы, шаблоны, пользователи и миграции в комплекте. |
-| Flask | Минималистичный веб-фреймворк. Даёт маршруты и шаблоны, остальное подключается расширениями. |
-| React | Библиотека для интерфейсов из компонентов. React DOM выводит их на веб-страницу. |
-| HTMX | Обновляет части страницы через HTML-атрибуты, почти без JavaScript. |
-| Jinja2 | Шаблонизатор: подставляет данные в текст или HTML, поддерживает циклы и условия. |
-| Pydantic | Проверяет и преобразует данные по аннотациям типов Python. |
-| Bootstrap | CSS-фреймворк: готовая сетка, кнопки, формы и другие элементы интерфейса. |
-| Starlette | Лёгкий ASGI-фреймворк, основа FastAPI: маршруты, middleware, запросы и ответы. |
-| Nuclio | Платформа serverless-функций: запускает код по HTTP, расписанию или событию. nuclio-sdk даёт типы события и ответа для Python. |
+| FastAPI | Asynchronous API framework. Validates data by Python types and builds the documentation itself. |
+| Django | Full web framework: ORM, admin panel, forms, templates, users and migrations included. |
+| Flask | Minimalist web framework. Provides routes and templates, the rest comes with extensions. |
+| React | Library for building interfaces from components. React DOM renders them on a web page. |
+| HTMX | Updates parts of a page through HTML attributes, with almost no JavaScript. |
+| Jinja2 | Template engine: puts data into text or HTML, supports loops and conditions. |
+| Pydantic | Validates and converts data based on Python type annotations. |
+| Bootstrap | CSS framework: a ready-made grid, buttons, forms and other interface elements. |
+| Starlette | Lightweight ASGI framework, the base of FastAPI: routes, middleware, requests and responses. |
+| Nuclio | Serverless platform: runs code on an HTTP request, a schedule or an event. nuclio-sdk provides the event and response types for Python. |
 
-## Расширения фреймворков
+## Framework Extensions
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Django REST Framework | Надстройка над Django для REST API: сериализаторы, права доступа, пагинация. |
-| pydantic-settings | Читает настройки из переменных окружения и .env и проверяет их через Pydantic. |
-| ReDoc / OpenAPI | OpenAPI: стандарт описания REST API. ReDoc превращает такое описание в страницу документации. |
-| Flask-Login | Управляет входом пользователей во Flask: сессия, текущий пользователь, закрытые страницы. |
-| Flask-WTF, WTForms | Формы для Flask: описание полей, проверка ввода, защита от CSRF. |
-| Flask-SQLAlchemy | Подключает SQLAlchemy к Flask и берёт на себя настройку и сессии базы. |
-| Werkzeug | Набор WSGI-инструментов, основа Flask. Содержит функции хеширования паролей. |
-| Djoser | Готовые endpoints для Django REST Framework: регистрация, вход, смена пароля, профиль. |
-| Simple JWT | Авторизация по JWT-токенам для Django REST Framework: выдача, обновление и проверка. |
-| django-filter | Фильтрация списков по параметрам запроса на основе полей модели Django. |
-| django-cors-headers | Добавляет заголовки CORS, чтобы браузер разрешал запросы к API с другого адреса. |
-| fastapi-problem-details | Приводит ошибки FastAPI к стандартному формату Problem Details (RFC 9457). |
-| python-multipart | Разбирает данные форм и загруженные файлы. Нужен FastAPI для приёма форм. |
-| drf-spectacular | Строит схему OpenAPI по коду Django REST Framework, показывает её в Swagger UI и ReDoc. |
+| Django REST Framework | Toolkit on top of Django for REST APIs: serializers, permissions, pagination. |
+| pydantic-settings | Reads settings from environment variables and .env files and validates them with Pydantic. |
+| ReDoc / OpenAPI | OpenAPI: a standard for describing REST APIs. ReDoc turns such a description into a documentation page. |
+| Flask-Login | Manages user sign-in in Flask: session, current user, protected pages. |
+| Flask-WTF, WTForms | Forms for Flask: field definitions, input validation, CSRF protection. |
+| Flask-SQLAlchemy | Connects SQLAlchemy to Flask and takes care of database configuration and sessions. |
+| Werkzeug | Set of WSGI tools, the base of Flask. Includes password hashing functions. |
+| Djoser | Ready-made endpoints for Django REST Framework: registration, sign-in, password change, profile. |
+| Simple JWT | JWT authentication for Django REST Framework: issuing, refreshing and verifying tokens. |
+| django-filter | Filters lists by query parameters, based on the fields of Django models. |
+| django-cors-headers | Adds CORS headers so that the browser allows API requests from another address. |
+| fastapi-problem-details | Brings FastAPI errors to the standard Problem Details format (RFC 9457). |
+| python-multipart | Parses form data and uploaded files. FastAPI needs it to accept forms. |
+| drf-spectacular | Builds an OpenAPI schema from Django REST Framework code and shows it in Swagger UI and ReDoc. |
 
-## Асинхронность и конкурентность
+## Async & Concurrency
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| asyncio | Встроенный модуль Python. Асинхронный код на async / await: много операций ввода-вывода в одном потоке. |
-| threading | Встроенный модуль Python. Потоки внутри одного процесса и средства их синхронизации. |
-| multiprocessing | Встроенный модуль Python. Запуск кода в отдельных процессах: изоляция и использование нескольких ядер. |
-| concurrent.futures | Встроенный модуль Python. Пулы потоков и процессов для параллельного выполнения функций. |
-| contextvars | Встроенный модуль Python. Хранит данные текущего запроса или задачи в асинхронном коде. |
+| asyncio | Python standard library module. Asynchronous code with async / await: many I/O operations in one thread. |
+| threading | Python standard library module. Threads inside one process and the tools to synchronize them. |
+| multiprocessing | Python standard library module. Runs code in separate processes: isolation and use of several cores. |
+| concurrent.futures | Python standard library module. Pools of threads and processes for running functions in parallel. |
+| contextvars | Python standard library module. Keeps the data of the current request or task in asynchronous code. |
 
-## Брокеры сообщений и фоновые задачи
+## Message Brokers & Background Jobs
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Celery | Очередь фоновых задач. Выполняет долгую работу отдельно от веб-запроса. |
-| Apache Kafka (aiokafka) | Брокер потоков событий. aiokafka читает и отправляет события из асинхронного Python. |
-| Apache Airflow | Запускает по расписанию цепочки задач и следит за их выполнением. |
+| Celery | Background task queue. Does long work separately from the web request. |
+| Apache Kafka (aiokafka) | Event streaming broker. aiokafka reads and sends events from asynchronous Python. |
+| Apache Airflow | Runs chains of tasks on a schedule and monitors them. |
 
-## Базы данных и ORM
+## Databases & ORM
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| PostgreSQL | Мощная реляционная база данных с открытым кодом. Надёжна для продакшена и сложных запросов. |
-| Redis | Быстрое хранилище в памяти: кеш, очереди, счётчики. redis-py: клиент для Python. |
-| SQLite | Встраиваемая база данных в одном файле, без отдельного сервера. Удобна для прототипов и небольших программ. |
-| SQLAlchemy | Главная библиотека Python для работы с базами: ORM и построитель SQL-запросов. |
-| Alembic | Миграции для SQLAlchemy: хранит историю изменений схемы базы и применяет их по порядку. |
-| TimescaleDB | Расширение PostgreSQL для временных рядов: быстро хранит и агрегирует показания датчиков и события. |
-| asyncpg | Быстрый асинхронный драйвер PostgreSQL. |
-| psycopg2 | Классический синхронный драйвер PostgreSQL. Через него к базе подключается Django. |
-| aiocache | Асинхронный кеш с единым интерфейсом для памяти, Redis и Memcached. |
+| PostgreSQL | Powerful open-source relational database. Reliable for production and complex queries. |
+| Redis | Fast in-memory storage: cache, queues, counters. redis-py is the client for Python. |
+| SQLite | Embedded database in a single file, with no separate server. Handy for prototypes and small programs. |
+| SQLAlchemy | The main Python library for working with databases: an ORM and an SQL query builder. |
+| Alembic | Migrations for SQLAlchemy: keeps the history of database schema changes and applies them in order. |
+| TimescaleDB | PostgreSQL extension for time series: stores and aggregates sensor readings and events quickly. |
+| asyncpg | Fast asynchronous PostgreSQL driver. |
+| psycopg2 | Classic synchronous PostgreSQL driver. Django connects to the database through it. |
+| aiocache | Asynchronous cache with one interface for memory, Redis and Memcached. |
 
-## Боты и интеграции
+## Bots & Integrations
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Axios | HTTP-клиент для JavaScript: запросы к API из браузера и Node.js. |
-| HTTPX | HTTP-клиент с синхронным и асинхронным режимами. |
-| Google Drive API | Интерфейс Google Диска: поиск, чтение и загрузка файлов из программы. |
-| Telethon | Клиент Telegram по протоколу MTProto: работает от имени аккаунта или бота. |
-| aiogram | Асинхронный фреймворк для Telegram-ботов. |
-| pyTelegramBotAPI (telebot) | Библиотека для Telegram-ботов: обёртка над Bot API с обработчиками команд. |
-| VK API | Интерфейс ВКонтакте для программ: публикации, сообщества, сообщения. |
-| MAX Bot API | HTTP-интерфейс мессенджера MAX для ботов и публикаций в каналах. |
-| httpx2 | HTTP-клиент с синхронным и асинхронным режимами. Продолжение HTTPX от команды Pydantic. |
-| Requests | Самый известный синхронный HTTP-клиент Python с простым интерфейсом. |
-| Telegram Bot API | HTTP-интерфейс Telegram для ботов: отправка сообщений, фото и альбомов. |
-| Totum | Low-code платформа для учётных таблиц и бизнес-процессов. |
-| smtplib | Встроенный модуль Python. Отправка писем по протоколу SMTP. |
+| Axios | HTTP client for JavaScript: API requests from the browser and Node.js. |
+| HTTPX | HTTP client with synchronous and asynchronous modes. |
+| Google Drive API | Interface to Google Drive: finding, reading and uploading files from code. |
+| Telethon | Telegram client over the MTProto protocol: works on behalf of an account or a bot. |
+| aiogram | Asynchronous framework for Telegram bots. |
+| pyTelegramBotAPI (telebot) | Library for Telegram bots: a wrapper around the Bot API with command handlers. |
+| VK API | Programming interface of the VK social network: posts, communities, messages. |
+| MAX Bot API | HTTP interface of the MAX messenger for bots and channel posts. |
+| httpx2 | HTTP client with synchronous and asynchronous modes. Continuation of HTTPX by the Pydantic team. |
+| Requests | The best-known synchronous HTTP client for Python, with a simple interface. |
+| Telegram Bot API | Telegram's HTTP interface for bots: sending messages, photos and albums. |
+| Totum | Low-code platform for accounting tables and business processes. |
+| smtplib | Python standard library module. Sends e-mail over SMTP. |
 
-## Тестирование
+## Testing
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| pytest | Основной инструмент тестирования в Python: простые проверки, фикстуры, плагины. |
-| unittest | Встроенный модуль Python. Тесты: классы с проверками, подмена зависимостей (mock). |
-| coverage | Измеряет, какие строки кода выполнились во время тестов. |
-| pytest-cov | Плагин pytest: показывает, какая часть кода покрыта тестами. |
-| pytest-django | Плагин pytest для Django: тестовая база, клиент, настройки. |
-| pytest-timeout | Плагин pytest: прерывает тест, если он выполняется слишком долго. |
+| pytest | The main testing tool in Python: simple assertions, fixtures, plugins. |
+| unittest | Python standard library module. Tests as classes with assertions, and mocks for dependencies. |
+| coverage | Measures which lines of code were executed during the tests. |
+| pytest-cov | pytest plugin: shows how much of the code is covered by tests. |
+| pytest-django | pytest plugin for Django: test database, client, settings. |
+| pytest-timeout | pytest plugin: stops a test that runs for too long. |
 
 ## DevOps
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Docker | Упаковывает приложение с окружением в контейнер, который одинаково работает везде. |
-| Docker Compose | Описывает и запускает несколько контейнеров вместе одной командой. |
-| Nginx | Веб-сервер и обратный прокси: раздаёт статику и направляет запросы нужным сервисам. |
-| GitHub Actions | CI/CD от GitHub: тесты, сборка и деплой по событию в репозитории. |
-| GitLab CI | CI/CD от GitLab: конвейер проверок, сборки и публикации. |
-| Uvicorn | ASGI-сервер. Принимает HTTP-запросы и передаёт их асинхронному приложению, например на FastAPI. |
-| Gunicorn | WSGI-сервер для продакшена. Запускает Python-приложение в нескольких процессах. |
-| Dependabot | Сервис GitHub: находит устаревшие зависимости и открывает pull request с обновлением. |
-| GitHub Pages | Бесплатный хостинг статических сайтов прямо из репозитория. |
-| Docker Hub | Публичное хранилище Docker-образов. |
-| launchd (macOS) | Планировщик и менеджер служб macOS: запуск программ по расписанию и при входе. |
+| Docker | Packs an application with its environment into a container that runs the same everywhere. |
+| Docker Compose | Describes several containers and starts them together with one command. |
+| Nginx | Web server and reverse proxy: serves static files and routes requests to the right services. |
+| GitHub Actions | CI/CD by GitHub: tests, builds and deployment triggered by repository events. |
+| GitLab CI | CI/CD by GitLab: a pipeline of checks, builds and releases. |
+| Uvicorn | ASGI server. Accepts HTTP requests and passes them to an asynchronous application, such as one built with FastAPI. |
+| Gunicorn | WSGI server for production. Runs a Python application in several processes. |
+| Dependabot | GitHub service: finds outdated dependencies and opens pull requests with updates. |
+| GitHub Pages | Free hosting of static sites straight from a repository. |
+| Docker Hub | Public registry of Docker images. |
+| launchd (macOS) | Scheduler and service manager of macOS: starts programs on a schedule and at login. |
 
-## Инструменты разработки
+## Development Tools
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Git, GitHub | Git хранит историю изменений кода. GitHub: хостинг репозиториев и совместная работа. |
-| Node.js, npm | Node.js выполняет JavaScript вне браузера, npm устанавливает его пакеты. |
-| Vite | Быстрый сервер разработки и сборщик фронтенда. |
-| uv | Быстрый менеджер пакетов, окружений и версий Python. Заменяет pip, venv и pip-tools. |
-| Ruff | Очень быстрый линтер и форматтер Python. Заменяет Flake8, isort и Black. |
-| mypy | Проверяет типы Python без запуска кода и находит ошибки заранее. |
-| pre-commit | Запускает проверки автоматически перед каждым коммитом. |
-| Jupyter Notebook | Интерактивные блокноты: код, результаты и пояснения в одном документе. |
-| Loguru | Удобное логирование вместо стандартного logging: минимум настройки, цвет, ротация файлов. |
-| Obsidian | Приложение для заметок в Markdown. Файлы лежат локально и связываются ссылками. |
-| Flake8 и плагины, isort | Flake8 проверяет стиль и простые ошибки Python, isort сортирует импорты. |
-| Hatchling | Собирает Python-проект в пакет по настройкам из pyproject.toml. |
-| setuptools | Классический инструмент сборки Python-пакетов. |
-| Templater (плагин Obsidian) | Шаблоны заметок с переменными и запуском JavaScript. |
-| Meta Bind (плагин Obsidian) | Поля ввода, списки и кнопки внутри заметки, связанные с её свойствами. |
-| Плагины Obsidian: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs | Расширяют Obsidian: резервные копии в Git, ИИ-помощник, схемы, доски задач, файлы и документы Google. |
-| Mermaid | Язык для схем текстом: диаграмма рисуется из описания прямо в Markdown. |
-| logging | Встроенный модуль Python. Журналирование: уровни, форматы и вывод сообщений программы. |
+| Git, GitHub | Git keeps the history of code changes. GitHub hosts repositories and supports teamwork. |
+| Node.js, npm | Node.js runs JavaScript outside the browser, npm installs its packages. |
+| Vite | Fast development server and bundler for the frontend. |
+| uv | Fast manager of Python packages, environments and versions. Replaces pip, venv and pip-tools. |
+| Ruff | Very fast Python linter and formatter. Replaces Flake8, isort and Black. |
+| mypy | Checks Python types without running the code and finds errors early. |
+| pre-commit | Runs checks automatically before every commit. |
+| Jupyter Notebook | Interactive notebooks: code, results and explanations in one document. |
+| Loguru | Convenient logging instead of the standard logging module: minimal setup, colors, file rotation. |
+| Obsidian | Application for notes in Markdown. Files are stored locally and connected with links. |
+| Flake8 & plugins, isort | Flake8 checks Python style and simple errors, isort sorts imports. |
+| Hatchling | Builds a Python project into a package using the settings from pyproject.toml. |
+| setuptools | Classic tool for building Python packages. |
+| Templater (Obsidian plugin) | Note templates with variables and JavaScript execution. |
+| Meta Bind (Obsidian plugin) | Input fields, lists and buttons inside a note, linked to its properties. |
+| Obsidian plugins: Git, Copilot, draw.io, Kanban, Drive on Demand, Embed Google Docs | Extend Obsidian: backups to Git, an AI assistant, diagrams, task boards, Google files and documents. |
+| Mermaid | Language for diagrams as text: a diagram is drawn from its description right in Markdown. |
+| logging | Python standard library module. Logging: levels, formats and output of program messages. |
 
-## Безопасность и авторизация
+## Security & Authentication
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| Keycloak | Готовый сервер единого входа: пользователи, роли, OAuth 2.0 и OpenID Connect. |
-| argon2-cffi | Хеширует пароли алгоритмом Argon2, устойчивым к подбору на видеокартах. |
-| PyJWT | Создаёт и проверяет JWT: подписанные токены для авторизации. |
-| cryptography | Криптография для Python: ключи, подписи, шифрование, сертификаты. |
+| Keycloak | Ready-made single sign-on server: users, roles, OAuth 2.0 and OpenID Connect. |
+| argon2-cffi | Hashes passwords with the Argon2 algorithm, which resists guessing on graphics cards. |
+| PyJWT | Creates and verifies JWTs: signed tokens for authorization. |
+| cryptography | Cryptography for Python: keys, signatures, encryption, certificates. |
 
-## Анализ данных
+## Data Analysis
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| pandas | Работа с таблицами: чтение Excel и CSV, фильтры, группировка, объединение. |
-| NumPy | Быстрые вычисления с массивами чисел, основа научных библиотек Python. |
-| Matplotlib | Построение графиков и диаграмм с сохранением в файл. |
-| openpyxl | Чтение и запись файлов Excel (.xlsx), включая оформление ячеек. |
+| pandas | Working with tables: reading Excel and CSV, filtering, grouping, merging. |
+| NumPy | Fast calculations with arrays of numbers, the base of Python's scientific libraries. |
+| Matplotlib | Draws charts and graphs and saves them to a file. |
+| openpyxl | Reads and writes Excel files (.xlsx), including cell formatting. |
 
-## Вспомогательные библиотеки
+## Utility Libraries
 
-| Технология | Что это |
+| Technology | What it is |
 |---|---|
-| python-dotenv | Загружает переменные окружения из файла .env, чтобы не хранить секреты в коде. |
-| PyYAML | Чтение и запись YAML, формата настроек и метаданных. |
-| pybase62 | Кодирует числа и байты в Base62 (цифры и латинские буквы). Удобно для коротких ссылок. |
-| Click | Создание команд для терминала через декораторы: параметры, проверки, справка. |
-| argparse | Встроенный модуль Python. Разбор аргументов командной строки и автоматическая справка. |
-| tabulate | Выводит данные аккуратной таблицей в терминал или текст. |
-| python-dateutil | Расширенная работа с датами: разбор разных форматов, интервалы, часовые пояса. |
-| typing_extensions | Новые возможности типизации Python для старых версий языка. |
-| Pygame | Библиотека для 2D-игр: графика, звук, клавиатура. |
-| subprocess | Встроенный модуль Python. Запускает внешние программы и получает их вывод. |
-| python-docx | Чтение и создание документов Word (.docx). |
-| WeasyPrint | Превращает HTML и CSS в PDF. |
-| ReportLab | Создаёт PDF из кода Python: текст, таблицы, графика. |
-| XlsxWriter | Запись файлов Excel с оформлением, формулами и графиками. |
-| pypdf | Чтение и изменение PDF: страницы, текст, объединение. |
-| Pillow | Обработка изображений: открытие, изменение размера, смена формата. |
-| pillow-heif | Добавляет в Pillow поддержку HEIC/HEIF, формата фото с iPhone. |
-| tzdata | База часовых поясов для Python, нужна модулю zoneinfo. |
+| python-dotenv | Loads environment variables from a .env file, so that secrets are not kept in the code. |
+| PyYAML | Reads and writes YAML, a format for settings and metadata. |
+| pybase62 | Encodes numbers and bytes in Base62 (digits and Latin letters). Handy for short links. |
+| Click | Creates terminal commands with decorators: parameters, validation, help. |
+| argparse | Python standard library module. Parses command-line arguments and generates help. |
+| tabulate | Prints data as a neat table in the terminal or in text. |
+| python-dateutil | Extended work with dates: parsing different formats, intervals, time zones. |
+| typing_extensions | New Python typing features for older versions of the language. |
+| Pygame | Library for 2D games: graphics, sound, keyboard. |
+| subprocess | Python standard library module. Starts external programs and reads their output. |
+| python-docx | Reads and creates Word documents (.docx). |
+| WeasyPrint | Turns HTML and CSS into PDF. |
+| ReportLab | Creates PDFs from Python code: text, tables, graphics. |
+| XlsxWriter | Writes Excel files with formatting, formulas and charts. |
+| pypdf | Reads and changes PDFs: pages, text, merging. |
+| Pillow | Image processing: opening, resizing, changing the format. |
+| pillow-heif | Adds HEIC/HEIF support to Pillow, the photo format of the iPhone. |
+| tzdata | Time zone database for Python, needed by the zoneinfo module. |
