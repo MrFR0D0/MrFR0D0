@@ -1,0 +1,24 @@
+name: Rebuild the site
+
+# The portfolio site is built from these files: https://github.com/MrFR0D0/MrFR0D0.github.io
+on:
+  push:
+    branches: [master]
+    paths:
+      - "README*.md"
+      - "STACK*.md"
+  workflow_dispatch:
+
+# The built-in token is not used: it has no access to another repository.
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the build of the site
+        run: gh workflow run pages.yml --repo MrFR0D0/MrFR0D0.github.io --ref main
+        env:
+          # A fine-grained token for that repository only, with the "Actions: read and write" permission.
+          GH_TOKEN: ${{ secrets.SITE_TOKEN }}
