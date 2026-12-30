@@ -32,6 +32,6 @@
 ## 🚀 Projects
 
 - 🏭 **[onsite-floor](https://github.com/MrFR0D0/onsite-floor)**: a self-hosted system for small manufacturers, designed to track equipment effectiveness (OEE), trace product batches and monitor production processes. The project is in development.
-- ⚔️ **[Legends of Wuno](https://github.com/Kesh113/Legends-of-Wuno)**: a commercial RPG game, a team project.
+- ⚔️ **[Legends of Wuno](https://github.com/MrFR0D0/Legends-of-Wuno)**: a commercial RPG game, a team project. My part: the shop and orders, character creation, separate startup of Django and Celery in Docker.
 - 🥗 **[Foodgram](https://github.com/MrFR0D0/foodgram)**: a service for storing recipes. [Demo](https://mrfr0d0.github.io/foodgram/) (static version).
 - 🔒 **Content automation platform**: publishes Obsidian notes to Telegram, VK and MAX.
