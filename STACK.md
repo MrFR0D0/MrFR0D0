@@ -48,6 +48,8 @@
 | fastapi-problem-details | Brings FastAPI errors to the standard Problem Details format (RFC 9457). |
 | python-multipart | Parses form data and uploaded files. FastAPI needs it to accept forms. |
 | drf-spectacular | Builds an OpenAPI schema from Django REST Framework code and shows it in Swagger UI and ReDoc. |
+| React Router | Routing in React: different addresses show different screens without reloading the page. |
+| TanStack Query | Loading and caching server data in React. |
 
 ## Async & Concurrency
 
@@ -109,6 +111,8 @@
 | pytest-cov | pytest plugin: shows how much of the code is covered by tests. |
 | pytest-django | pytest plugin for Django: test database, client, settings. |
 | pytest-timeout | pytest plugin: stops a test that runs for too long. |
+| Vitest | Tests for JavaScript and TypeScript, runs on the Vite configuration. |
+| Testing Library, web-vitals | Testing Library: interface tests from the user's point of view. web-vitals: page speed measurement. |
 
 ## DevOps
 
@@ -138,6 +142,7 @@
 | mypy | Checks Python types without running the code and finds errors early. |
 | pre-commit | Runs checks automatically before every commit. |
 | Jupyter Notebook | Interactive notebooks: code, results and explanations in one document. |
+| Biome | Linter and formatter for JavaScript, TypeScript and CSS in one program. Replaces ESLint and Prettier. |
 | Loguru | Convenient logging instead of the standard logging module: minimal setup, colors, file rotation. |
 | Obsidian | Application for notes in Markdown. Files are stored locally and connected with links. |
 | Flake8 & plugins, isort | Flake8 checks Python style and simple errors, isort sorts imports. |
