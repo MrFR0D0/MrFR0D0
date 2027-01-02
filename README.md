@@ -2,7 +2,7 @@
 
 🇬🇧 English · [🇷🇺 Русский](https://github.com/MrFR0D0/MrFR0D0/blob/master/README.ru.md)
 
-**Fullstack developer (Python + TypeScript) with 4 years of commercial experience.** Before that, I spent 6 years as a lead process engineer at an aviation company.
+**Professional fullstack developer (Python + TypeScript) since 2023.** Engineering background in manufacturing.
 
 📢 **Open to job offers:** Middle / Middle+ · Remote
 
